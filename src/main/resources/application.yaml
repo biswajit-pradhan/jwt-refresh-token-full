@@ -1,0 +1,26 @@
+auth:
+  jwt-refresh-token-validity: 3600000
+  jwt-secret: 6Hn+xOZzfsA64flGn6f7B/gOc0g2MgEFVJCMfA4y4as=
+  jwt-token-validity: 10000
+spring:
+  application:
+    name: JwtrefreshTokenPractice
+  datasource:
+    driver-class-name: org.h2.Driver
+    username: sa
+    initialization-mode: always
+#    url: jdbc:h2:file:./h2-data/bankingsystem
+    url: jdbc:h2:mem:bankingsystem
+    password: null
+  jpa:
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
