@@ -12,6 +12,4 @@ import com.jwtpractice.entity.UserInfo;
 @Repository
 public interface UserInfoRepository extends JpaRepository<UserInfo, Integer> {
     Optional<UserInfo> findByUserEmail(String username);
-
-    void deleteRefreshTokenByUserId(Integer userId);
 }

@@ -16,7 +16,7 @@ public class JwtRequest {
     @Schema(example = "admin@gmail.com")
     private String username;
 
-    @Schema(example = "Admin@123")
+    @Schema(example = "admin123")
     private String password;
 
 }

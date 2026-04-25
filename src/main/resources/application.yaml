@@ -1,7 +1,7 @@
 auth:
   jwt-refresh-token-validity: 3600000
   jwt-secret: 6Hn+xOZzfsA64flGn6f7B/gOc0g2MgEFVJCMfA4y4as=
-  jwt-token-validity: 10000
+  jwt-token-validity: 50000
 spring:
   application:
     name: JwtrefreshTokenPractice
